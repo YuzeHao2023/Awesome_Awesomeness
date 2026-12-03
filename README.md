@@ -362,6 +362,7 @@ This is a maintained version of [Awesome-Awesomeness](https://github.com/bayandi
 	- [REST](https://github.com/marmelab/awesome-rest)
 	- [Robotics](https://github.com/Kiloreux/awesome-robotics)
 	- [Robotic Tooling](https://github.com/protontypes/awesome-robotic-tooling)
+	- [Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 	- [RNN](https://github.com/kjw0612/awesome-rnn)
     - [Safety Tools](https://github.com/roostorg/awesome-safety-tools)
 	- [Scalability](https://github.com/binhnguyennus/awesome-scalability)
